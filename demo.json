@@ -1,0 +1,8 @@
+{
+  "groups": [
+    {"locale":"en-US","variant":"control","window":"library-demo-week","contract":{"event":"reservation_confirmed","revision":"v1","denominator":"eligible_visits"},"eligible":100,"completed":12},
+    {"locale":"en-US","variant":"draft","window":"library-demo-week","contract":{"event":"reservation_confirmed","revision":"v1","denominator":"eligible_visits"},"eligible":100,"completed":15},
+    {"locale":"es-US","variant":"control","window":"library-demo-week","contract":{"event":"reservation_confirmed","revision":"v1","denominator":"eligible_visits"},"eligible":100,"completed":8},
+    {"locale":"es-US","variant":"draft","window":"library-demo-week","contract":{"event":"reserve_button_clicked","revision":"v1","denominator":"eligible_visits"},"eligible":100,"completed":23}
+  ]
+}
